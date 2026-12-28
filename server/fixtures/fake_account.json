@@ -1,0 +1,37 @@
+{
+  "ok": true,
+  "email": "pilot@example.com",
+  "edition": "standard",
+  "demoMinutesLeft": null,
+  "machines": [],
+  "fuel": {
+    "balance": 500,
+    "weekly": 500,
+    "demo": false,
+    "renews": null,
+    "free": 500,
+    "resets": 0,
+    "resetsBy": null,
+    "resetAsk": null
+  },
+  "discord": null,
+  "referral": null,
+  "account": {
+    "email": "pilot@example.com",
+    "edition": "standard",
+    "demoMinutesLeft": null,
+    "machines": [],
+    "fuel": {
+      "balance": 500,
+      "weekly": 500,
+      "demo": false,
+      "renews": null,
+      "free": 500,
+      "resets": 0,
+      "resetsBy": null,
+      "resetAsk": null
+    },
+    "discord": null,
+    "referral": null
+  }
+}

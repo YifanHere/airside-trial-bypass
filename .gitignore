@@ -1,0 +1,74 @@
+# 本地运行数据：证书私钥、解密后的许可证、备份、日志等
+local/
+
+# Python 虚拟环境与缓存
+.venv/
+.venv-*/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# 构建、提取、备份与抓包产物
+build/
+dist/
+backup/
+decrypted/
+forged/
+patched/
+extracted/
+extracted_launcher/
+captures/
+captures_*/
+resources/
+resources_*/
+launch_captures/
+probe/
+mitm/
+
+# 可执行文件和第三方程序集不要提交
+*.exe
+*.dll
+*.nupkg
+*.zip
+*.7z
+
+# 证书与私钥
+*.key
+*.pem
+*.crt
+*.cer
+*.p12
+*.pfx
+
+# 日志、进程号、抓包、转储与截图
+*.log
+*.pid
+*.mitm
+*.nettrace
+*.etl
+*.dump
+*.pcap
+*.png
+*.jpg
+*.jpeg
+
+# 其它本地备份
+*.orig
+*.bak
+hosts.backup*
+
+# 编辑器与系统文件
+.vs/
+.vscode/
+.idea/
+*.suo
+*.user
+Thumbs.db
+Desktop.ini
+
+# 环境变量文件
+.env
+.env.*

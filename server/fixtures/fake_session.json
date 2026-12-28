@@ -1,0 +1,18 @@
+{
+  "ok": true,
+  "every": 60,
+  "crew_ai": false,
+  "data": true,
+  "rate": false,
+  "played_min": 0,
+  "fuel": {
+    "balance": 500,
+    "free": 500,
+    "paid": 0,
+    "renews": null,
+    "weekly": 500,
+    "demo": false,
+    "resets": 0,
+    "resets_expire": null
+  }
+}
