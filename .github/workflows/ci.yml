@@ -3,21 +3,43 @@ name: 代码检查
 on:
   push:
   pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
   syntax:
-    runs-on: windows-latest
+    name: 语法与静态检查
+    # 这里只做跨平台的静态检查，使用 Ubuntu 可以节省私有仓库的 Actions 分钟数。
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - name: 检出代码
-        uses: actions/checkout@v4
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
 
       - name: 安装 Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
         with:
           python-version: "3.13"
 
       - name: 检查 Python 语法
         run: python -m compileall -q tools server
+
+      - name: 校验示例 JSON
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+
+          for path in sorted(Path("server/fixtures").glob("*.json")):
+              json.loads(path.read_text(encoding="utf-8"))
+              print(f"OK: {path}")
+          PY
 
       - name: 检查 PowerShell 语法
         shell: pwsh
