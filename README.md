@@ -1,6 +1,9 @@
 # Airside Trial Bypass
 
 如有条件，请优先支持正版！
+
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
+
 面向 **Airside ATC Simulator**（Microsoft Flight Simulator 2024 插件）的本地 60 分钟试用期绕过工具。项目通过修补本机客户端、生成本地许可证并模拟账号服务器，让试用期已经结束的本机仍能启动模拟器。
 
 > **使用范围与免责声明**：本项目仅用于你在本机合法安装的 Airside 副本，进行互操作、安全与逆向工程研究。请勿分发修改后的商业程序集，也不要将它用于绕过他人的授权。本项目与 Airside 官方及 Microsoft 无关，不包含任何官方可执行文件、许可证、账号数据或私钥；本地服务器和证书只用于将本机流量指向本机。使用者应自行确保使用行为符合当地法律、软件许可条款及第三方服务条款，并自行承担相关风险。
@@ -117,4 +120,9 @@ airside-trial-bypass/
 
 ## 许可证
 
-本项目使用 [MIT License](LICENSE)。该许可证仅适用于本仓库的源码和文档，不授予任何 Airside、Microsoft 或其他第三方软件的权利。
+本项目采用 **MIT + No Capture License (MITNC-1.1)**，完整条款见 [LICENSE](LICENSE)。
+
+- MITNC 的 “NC” 指 **No Capture**，不是 NonCommercial。它对符合 “Excluded Party” 定义的 AI 实验室及相关主体不授予权利，并保留文本与数据挖掘权；其他个人、公司、研究者和实验室不受额外限制。
+- 该许可证属于 source-available（源码可用），不是 OSI 认可的开源许可证，GitHub 可能将其显示为 “Other”。
+- 上游曾使用 “MIT + No Claude License（MITNC-1.0）” 名称；当前采用的 1.1 已改为基于行为的 “No Capture” 条款，不再按名称排除单个公司。
+- 许可证仅适用于本仓库的源码和文档，不授予任何 Airside、Microsoft 或其他第三方软件的权利；许可证原文来自 [the-shop/mitnc v1.1](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)。
