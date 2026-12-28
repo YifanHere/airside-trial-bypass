@@ -112,6 +112,7 @@ airside-trial-bypass/
 
 - [技术原理](docs/HOW_IT_WORKS.md)
 - [常见问题](docs/TROUBLESHOOTING.md)
+- [安全策略](SECURITY.md)
 - [更新日志](CHANGELOG.md)
 
 ## 许可证
