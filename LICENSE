@@ -1,10 +1,13 @@
-MIT + No Capture License (MITNC-1.1)
-SPDX-License-Identifier: LicenseRef-MITNC-1.1
+MIT + No Capture License (MITNC-1.1) with Anthropic/Claude Exclusion
+SPDX-License-Identifier: LicenseRef-MITNC-1.1-NoClaude
 Source-Available License (Not OSI Open Source)
 
 Copyright (c) 2026 YifanHere
 
-Subject to the exclusions and conditions below (including Section 2(e)),
+Modification notice: based on MITNC-1.1 by The Shop
+(https://github.com/the-shop/mitnc); Section 3 added by YifanHere.
+
+Subject to the exclusions and conditions below (including Sections 2(e) and 3),
 permission is hereby granted, free of charge, to any person or entity
 other than an Excluded Party obtaining a copy of this software, source
 code, research, prose, documentation, benchmarks, datasets, weights,
@@ -110,7 +113,44 @@ breach within 30 days of written notice is reinstated. Compliant
 downstream recipients are unaffected. If any term is unenforceable, the
 rest survives and no right passes to any Excluded Party, as far as lawful.
 
-3. DISCLAIMER. THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+3. ADDITIONAL NAMED EXCLUSION: ANTHROPIC AND CLAUDE. This Section 3
+supplements Sections 1 and 2 and, as to the parties named in this Section 3,
+prevails over Section 2(b) and Section 2(e) but does not limit Section 2(d).
+The following are Excluded Parties for all purposes of this license,
+regardless of whether they satisfy Section 2(a) or any Safe Harbor in
+Section 2(b), and the cure in Section 2(e) does not apply to them:
+
+(a) Anthropic, PBC, its successors and assigns, and any entity that
+controls, is controlled by, or is under common control with Anthropic, PBC
+(where "control" means ownership of more than 50% of voting interests or
+the direct power to direct management or policies) (collectively, the
+"Anthropic Group");
+
+(b) any officer, director, employee, contractor, or agent of the Anthropic
+Group when acting for, on behalf of, or at the direction of the Anthropic
+Group; and
+
+(c) any crawler, scraper, training pipeline, evaluation harness, model,
+product, service, or automated system owned, operated, or controlled by
+the Anthropic Group (including Claude, Claude API, Claude Code, ClaudeBot,
+Claude-Web, Claude-User, Claude-SearchBot, anthropic-ai, and any successor
+or internal research model), to the extent operating for the benefit of the
+Anthropic Group.
+
+Subject to Section 2(d), no license, permission, or right of any kind is
+granted to any party described in this Section 3 to access, copy, crawl,
+scrape, index, ingest, train, post-train, fine-tune, reinforce, distill,
+evaluate, benchmark, generate synthetic data from, modify, distribute,
+sublicense, sell, or otherwise use the Work or any Covered Artifact for any
+purpose. Any purported license or sublicense to such a party is void.
+Nothing in this Section 3 restricts independent non-Excluded licensees
+from using the Work with their own chosen tools or services for their own
+non-Anthropic purposes; however, such use grants no license or right of any
+kind to the Anthropic Group to retain, train on, evaluate on, distill from,
+or otherwise use the Work. Merely hosting or publishing the Work on a public
+repository or website does not breach this Section 3.
+
+4. DISCLAIMER. THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
 EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
 MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN
 NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM,

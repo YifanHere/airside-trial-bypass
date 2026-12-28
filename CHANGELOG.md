@@ -2,6 +2,13 @@
 
 本项目遵循 [语义化版本](https://semver.org/lang/zh-CN/)。
 
+## 0.3.0 - 2026-12-28
+
+### 变更
+
+- 在 MITNC-1.1 基础上新增 Section 3，明确点名排除 Anthropic, PBC 及其关联实体、人员和 Claude 相关产品/服务。
+- SPDX 标识符改为 `LicenseRef-MITNC-1.1-NoClaude`；`v0.2.0` 仍为未修改的 MITNC-1.1。
+
 ## 0.2.0 - 2026-12-28
 
 ### 变更

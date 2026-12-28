@@ -2,7 +2,7 @@
 
 如有条件，请优先支持正版！
 
-[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
+[![License: MITNC-1.1 + Anthropic/Claude Exclusion](https://img.shields.io/badge/License-MITNC--1.1%20%2B%20Anthropic%2FClaude%20Exclusion-red.svg)](LICENSE)
 
 面向 **Airside ATC Simulator**（Microsoft Flight Simulator 2024 插件）的本地 60 分钟试用期绕过工具。项目通过修补本机客户端、生成本地许可证并模拟账号服务器，让试用期已经结束的本机仍能启动模拟器。
 
@@ -120,9 +120,10 @@ airside-trial-bypass/
 
 ## 许可证
 
-本项目采用 **MIT + No Capture License (MITNC-1.1)**，完整条款见 [LICENSE](LICENSE)。
+本项目采用 **MIT + No Capture License (MITNC-1.1)**，并在其基础上追加 **Anthropic / Claude 具名排除条款**，完整条款见 [LICENSE](LICENSE)。该修改版许可证在 SPDX 中标识为 `LicenseRef-MITNC-1.1-NoClaude`。
 
-- MITNC 的 “NC” 指 **No Capture**，不是 NonCommercial。它对符合 “Excluded Party” 定义的 AI 实验室及相关主体不授予权利，并保留文本与数据挖掘权；其他个人、公司、研究者和实验室不受额外限制。
+- MITNC 的 “NC” 指 **No Capture**，不是 NonCommercial。它对符合 “Excluded Party” 定义的 AI 实验室及相关主体不授予权利，并保留文本与数据挖掘权。
+- 本仓库在上游 MITNC-1.1 基础上新增 Section 3，明确将 Anthropic, PBC 及其关联实体、人员和 Claude 相关产品/服务列为 Excluded Party；无论其是否符合上游的行为排除标准，均不向其授予许可证权利，且不适用 30 天 cure（Section 2(d) 的独立被许可方临时使用例外不受影响）。
 - 该许可证属于 source-available（源码可用），不是 OSI 认可的开源许可证，GitHub 会将其显示为 “Other”。
-- 上游曾使用 “MIT + No Claude License（MITNC-1.0）” 名称；当前采用的 1.1 已改为基于行为的 “No Capture” 条款，不再按名称排除单个公司。
-- 许可证仅适用于本仓库的源码和文档，不授予任何 Airside、Microsoft 或其他第三方软件的权利；许可证原文来自 [the-shop/mitnc v1.1](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)。
+- 上游曾使用 “MIT + No Claude License（MITNC-1.0）” 名称；本项目结合了 1.1 的行为排除条款和 1.0 的具名排除思路。
+- 许可证仅适用于本仓库的源码和文档，不授予任何 Airside、Microsoft 或其他第三方软件的权利；上游原文来自 [the-shop/mitnc v1.1](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)，本项目对许可证文本的修改见 [LICENSE](LICENSE) Section 3。
